@@ -1,7 +1,7 @@
 
 # Iris Flower Classification
 
-A complete end-to-end machine learning project that classifies Iris flowers into one of three species—*Iris setosa*, *Iris versicolor*, and *Iris virginica*—using physical sepal and petal measurements.
+A complete end-to-end machine learning project that classifies Iris flowers into one of three species—*Iris setosa*, *Iris versicolor*, and *Iris virginica* using physical sepal and petal measurements.
 
 ## Problem Statement
 Botanists often need to identify the exact species of an Iris flower in the field using physical measurements. Manually distinguishing between closely related species can be time-consuming and prone to human error.
@@ -50,9 +50,11 @@ This project builds and deploys a machine learning model that automatically pred
 > **Final Recommendation:** The tuned **Logistic Regression** pipeline (with `StandardScaler`) is selected as the final model. It achieves **97.93% cross-validated accuracy**, runs fast, avoids overfitting on a small dataset, and exports cleanly as weights for a lightweight JavaScript web app.
 
 ## Project Structure
-```text
 Iris Flower Classification/
 ├── iris-flower-classification.ipynb   # Full EDA, tuning, evaluation & visuals
 ├── iris_logistic_regression.pkl       # Saved Scikit-learn pipeline (Python)
 ├── iris_model_weights.json            # Exported weights & intercepts (JavaScript)
 └── README.md                          # Project documentation
+
+## Live Demo
+**[Try the Iris Species Predictor](https://maanasa-n.github.io/Machine-Learning-Projects/Iris%20Flower%20Classification/)**
